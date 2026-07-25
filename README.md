@@ -1,44 +1,18 @@
-# StitchVaults™
+## Follow StitchVaults™
 
-## Premium Oversized Graphic T-Shirts | Indian Streetwear Brand
+🌐 Website
+https://www.stitchvaults.in
 
-Welcome to the official GitHub profile of **StitchVaults™**, an Indian streetwear brand creating premium oversized graphic T-shirts inspired by anime, spirituality, motivation, minimal aesthetics, and modern fashion.
+📸 Instagram
+https://www.instagram.com/stitchvault.print
 
-We believe every design tells a story. Our collections combine premium craftsmanship with bold creativity, helping people express their personality through fashion.
+📌 Pinterest
+https://in.pinterest.com/stitchvaults/
 
-## Explore StitchVaults™
+💼 LinkedIn
+https://www.linkedin.com/company/stitchvaults
 
-🌐 Website: https://www.stitchvaults.in
+🎨 Behance
+https://www.behance.net/jeetulala
 
-## Our Collections
-
-- Mahadev Legacy™
-- Ganpati Legacy™
-- Anime Collection
-- Minimal Collection
-- Motivational Streetwear
-- Oversized Graphic T-Shirts
-
-## Why StitchVaults™
-
-✔ Premium Quality Fabric
-
-✔ Oversized Comfort Fit
-
-✔ Unique Graphic Designs
-
-✔ Pan India Delivery
-
-✔ Modern Indian Streetwear
-
-## Connect With Us
-
-- Website: https://www.stitchvaults.in
-- Instagram: https://www.instagram.com/stitchvault.print/
-- LinkedIn: https://www.linkedin.com/company/stitchvaults/
-
----
-
-**StitchVaults™**
-
-**Your Design. Your Attitude.**
+⭐ Premium Oversized Graphic T-Shirts Made in India
